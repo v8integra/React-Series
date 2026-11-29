@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lemon Garlic Pasta · Mise</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <p class="site-name">Mise</p>
+      <nav>
+        <ul>
+          <li><a href="#">Recipes</a></li>
+          <li><a href="#">Planner</a></li>
+          <li><a href="#">Grocery List</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <h1>Lemon Garlic Pasta</h1>
+        <div class="recipe-hero">
+          <img src="pasta.jpg" alt="A bowl of pasta with parmesan, garlic and parsley" width="800" height="450">
+          <div class="recipe-summary">
+            <p>A bright, fast weeknight pasta that's on the table in 25 minutes.</p>
+            <dl>
+              <dt>Prep time</dt>
+              <dd>10 min</dd>
+              <dt>Cook time</dt>
+              <dd>15 min</dd>
+              <dt>Servings</dt>
+              <dd>4</dd>
+            </dl>
+          </div>
+        </div>
+
+        <h2>Ingredients</h2>
+        <ul class="ingredients">
+          <li>350 g spaghetti</li>
+          <li>3 tablespoons olive oil</li>
+          <li>4 cloves garlic, thinly sliced</li>
+          <li>1 lemon, zested and juiced</li>
+          <li>50 g grated Parmesan</li>
+          <li>1 small bunch parsley, chopped</li>
+          <li>Salt and black pepper</li>
+        </ul>
+
+        <h2>Steps</h2>
+        <ol>
+          <li>Cook the spaghetti in salted boiling water until just tender. Save a cup of the pasta water, then drain.</li>
+          <li>While the pasta cooks, warm the olive oil in a large pan over low heat and cook the garlic until golden, about 2 minutes.</li>
+          <li>Add the spaghetti to the pan with the lemon zest, lemon juice and a splash of pasta water.</li>
+          <li>Toss with the Parmesan until glossy, adding more pasta water if it looks dry.</li>
+          <li>Stir in the parsley, season with salt and pepper, and serve right away.</li>
+        </ol>
+
+        <h2>Add a note</h2>
+        <form>
+          <label for="note">Your note</label>
+          <textarea id="note" name="note"></textarea>
+
+          <label for="rating">Rating</label>
+          <select id="rating" name="rating">
+            <option value="">Choose a rating</option>
+            <option value="1">1 star</option>
+            <option value="2">2 stars</option>
+            <option value="3">3 stars</option>
+            <option value="4">4 stars</option>
+            <option value="5">5 stars</option>
+          </select>
+
+          <button type="submit">Save note</button>
+        </form>
+      </article>
+    </main>
+
+    <footer>
+      <p>Built while learning React</p>
+    </footer>
+  </body>
+</html>

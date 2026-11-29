@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grocery list · Mise</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="js/grocery.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <p class="site-name">Mise</p>
+      <nav>
+        <ul>
+          <li><a href="#">Recipes</a></li>
+          <li><a href="#">Planner</a></li>
+          <li><a href="#">Grocery List</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <h1>Grocery list</h1>
+        <form id="grocery-form">
+          <label for="new-item">Add an item</label>
+          <input id="new-item" name="new-item" type="text" autocomplete="off">
+          <button type="submit">Add</button>
+        </form>
+
+        <ul id="grocery-list" class="grocery-list"></ul>
+        <p id="items-left"></p>
+        <button type="button" id="clear-checked">Clear checked items</button>
+      </article>
+    </main>
+
+    <footer>
+      <p>Built while learning React</p>
+    </footer>
+  </body>
+</html>
